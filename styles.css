@@ -1,0 +1,26 @@
+:root{color-scheme:light dark;--bg:#eef1f7;--card:#fff;--ink:#17233c;--mute:#5b6780;--line:#d5dbe8;--blue:#2f4bd8;--done:#178a5e;--warn:#b4420e}
+@media(prefers-color-scheme:dark){:root{--bg:#101728;--card:#19233a;--ink:#e8ecf6;--mute:#9ba7c2;--line:#2d3a58;--blue:#8598ff;--done:#43c58f;--warn:#ff9a66}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+header,main{max-width:760px;margin:auto;padding:0 16px}
+h1{font-size:2rem;margin:20px 0 8px}h2{font-size:1.25rem;margin:0 0 10px}
+nav{display:flex;gap:4px;overflow-x:auto;border-bottom:2px solid var(--line)}
+nav a{padding:8px 12px;color:var(--mute);text-decoration:none}
+nav a.on{color:var(--blue);font-weight:700;box-shadow:0 2px var(--blue)}
+section{background:var(--card);border-radius:12px;padding:16px;margin:16px 0}
+button,input,select,textarea{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+button{cursor:pointer}.main{background:var(--blue);border-color:var(--blue);color:var(--card)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line)}
+.row>div:first-child{flex:1;min-width:150px}
+small{color:var(--mute);display:block}.warn{color:var(--warn)}
+.head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(14,1fr);gap:3px;width:100%}
+.grid button{aspect-ratio:1;padding:0;border-radius:4px;font-size:.65rem;color:var(--mute)}
+.grid button.on{background:var(--done);border-color:var(--done);color:var(--card)}
+.bars{display:flex;gap:6px;height:110px;align-items:flex-end;text-align:center}
+.bars div{flex:1}.bars i{display:block;background:var(--blue);border-radius:4px 4px 0 0;min-height:2px}
+label{display:block;margin:8px 0}label input,label select,label textarea{width:100%}
+dialog{width:min(420px,92vw);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px}
+#toast{position:fixed;bottom:12px;left:16px;right:16px;text-align:center;background:var(--ink);color:var(--bg);padding:10px;border-radius:8px}
+#toast:empty{display:none}
